@@ -1,0 +1,23 @@
+# Python / Django
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+.pytest_cache/
+.ruff_cache/
+backend/staticfiles/*
+!backend/staticfiles/.gitkeep
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+*.tsbuildinfo
+
+# Environment & Local
+.env
+.env.local
+.vercel
+.DS_Store
+Thumbs.db
