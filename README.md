@@ -83,7 +83,8 @@ flowchart LR
 │   │   └── types/caliber.ts      # Shared TypeScript interfaces
 │   ├── next.config.ts
 │   └── package.json
-├── .github/workflows/ci.yml      # GitHub Actions backend + frontend CI
+├── docs/
+│   └── ci-workflow.yml           # GitHub Actions backend + frontend CI template
 ├── Dockerfile
 ├── docker-compose.yml
 ├── vercel.json
